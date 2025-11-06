@@ -1,0 +1,100 @@
+# ==========================================================
+# 🌐 ARJUNA Resume Analyzer (Full Stack Project)
+# Backend: FastAPI (Python)
+# Frontend: React (Node + Tailwind)
+# ==========================================================
+
+# -------------------------
+# 🐍 Python / FastAPI Backend
+# -------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv/
+
+# Environment variables
+.env
+.env.*
+
+# Python build files
+build/
+dist/
+*.egg-info/
+*.spec
+
+# Logs & cache
+*.log
+*.pid
+*.out
+.mypy_cache/
+.pytest_cache/
+.cache/
+.coverage
+
+# Uploads / temp
+uploads/
+tmp/
+temp_*.pdf
+*.pdf
+
+
+# -------------------------
+# ⚛️ React Frontend
+# -------------------------
+frontend/node_modules/
+frontend/build/
+frontend/dist/
+
+# React environment files
+frontend/.env
+frontend/.env.local
+frontend/.env.development.local
+frontend/.env.production.local
+frontend/.env.test.local
+
+# Frontend cache & logs
+frontend/.cache/
+frontend/npm-debug.log*
+frontend/yarn-debug.log*
+frontend/yarn-error.log*
+
+
+# -------------------------
+# ⚙️ Global Configs / IDE
+# -------------------------
+.vscode/
+.idea/
+*.swp
+*.swo
+*.bak
+*.tmp
+*.temp
+
+
+# -------------------------
+# 💻 OS-Specific
+# -------------------------
+# Windows
+Thumbs.db
+Desktop.ini
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Linux
+*~
+
+
+# -------------------------
+# 🔥 Firebase / Keys
+# -------------------------
+firebase-debug.log
+serviceAccount.json
+google-services.json
